@@ -1,0 +1,6 @@
+age = int(input("Enter student age: "))
+
+if 10 <= age <= 20:
+    print("Enrollment successful! Welcome to the class.")
+else:
+    print("Enrollment denied. Age must be between 10 and 20.")
